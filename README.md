@@ -54,19 +54,14 @@ curl -X POST https://whattoplaynow.com/api/v1/games/confirm \
 
 ## What happens then
 
-1. We read your page and check the game, which takes up to a minute. You see the charts and searches it fits, and what to improve.
-2. We email you a code. It lasts 10 minutes and works for that one game.
-3. A person looks at the game, and we email you the answer.
+1. We check the game, which takes up to a minute, and email you a code. It lasts 10 minutes and works for that one game.
+2. Once you send the code, we look at the game and email you when it is live.
 
-Your game gets its own page and a place in the charts it fits, by country. Every link goes to your store or site. We don't host games or take a share.
+Your game gets its own page and a place in the charts it fits, by country. Every link goes to your store or site.
 
 ## Free promotion, every week
 
-Every Monday we draw up to 20 games per country and show them on our front page for a week. Any developer can enter, free:
-
-1. Submit your game.
-2. Put our stamp on your website. The code is under [My games](https://whattoplaynow.com/my-games).
-3. Post your game's link for more chances. Each place that brings 3 visits in 7 days adds one, up to 5.
+Every Monday up to 20 games per country win a free week on our front page. Put our stamp on your website to enter, and post your game for more chances.
 
 [How the draw works](https://whattoplaynow.com/games-of-the-week)
 

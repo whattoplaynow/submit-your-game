@@ -88,7 +88,3 @@ Every Monday we draw up to 20 games per country and show them on our front page 
 | `find_games` | Finds games by kind, subject, platform or free only |
 | `get_game` | Everything public about one game |
 | `whats_on` | What to play now in a country |
-
-## Good to know
-
-We launched in December 2026, so traffic is still small, and we can't promise how many players you will get.

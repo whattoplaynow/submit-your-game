@@ -76,7 +76,9 @@ Every Monday we draw up to 20 games per country and show them on our front page 
 - [Submit an Android game](https://whattoplaynow.com/submit-android-game)
 - [Submit a browser or HTML5 game](https://whattoplaynow.com/submit-web-game)
 - [Submit a Steam or PC game](https://whattoplaynow.com/submit-pc-game)
+- [Submit a daily or word game](https://whattoplaynow.com/submit-daily-game)
 - [Publish a vibe coded game](https://whattoplaynow.com/publish-a-vibe-coded-game)
+- [15 places to submit a game, compared](https://whattoplaynow.com/where-to-submit-your-game)
 - [Promote your game for free](https://whattoplaynow.com/promote-your-game)
 
 ## MCP tools
